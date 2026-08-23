@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Concepto">
+  <circle cx="60" cy="52" r="34" fill="none" stroke="#1A1D21" stroke-width="8"/>
+  <line x1="46" y1="97" x2="74" y2="97" stroke="#1A1D21" stroke-width="8" stroke-linecap="round"/>
+  <line x1="49" y1="111" x2="71" y2="111" stroke="#1A1D21" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="60" cy="52" r="14" fill="#F59A23"/>
+</svg>

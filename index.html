@@ -1,17 +1,130 @@
-﻿<!doctype html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>CONCEPTO Technology</title>
-<style type="text/css">
-.logo {
-}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concepto Technology B.V.</title>
+<meta name="description" content="Concepto Technology B.V. is an independent software company in the Netherlands, working at the intersection of software engineering and semantics.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<style>
+  @font-face {
+    font-family: "Inter";
+    src: url("fonts/inter-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Inter";
+    src: url("fonts/inter-latin-500-normal.woff2") format("woff2");
+    font-weight: 500;
+    font-display: swap;
+  }
+  :root {
+    --ink: #1a1d21;
+    --muted: #5b6470;
+    --faint: #8a919c;
+    --bg: #fdfcfa;
+    --amber: #f59a23;
+    --amber-deep: #e07b12;
+    --rule: #e9e5de;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 660px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  header {
+    padding: 88px 0 56px;
+    text-align: center;
+  }
+  header img {
+    width: min(330px, 74%);
+    height: auto;
+  }
+  header p.tagline {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 18px;
+    letter-spacing: 0.01em;
+  }
+  main { padding-bottom: 24px; }
+  section {
+    padding: 34px 0;
+    border-top: 1px solid var(--rule);
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--amber-deep);
+    margin-bottom: 14px;
+  }
+  p + p { margin-top: 14px; }
+  a { color: var(--amber-deep); text-decoration: none; border-bottom: 1px solid rgba(224,123,18,.35); }
+  a:hover { border-bottom-color: var(--amber-deep); }
+  strong { font-weight: 500; }
+  footer {
+    border-top: 1px solid var(--rule);
+    padding: 26px 0 56px;
+    color: var(--faint);
+    font-size: 14px;
+    line-height: 1.9;
+    text-align: center;
+  }
+  footer .sep { margin: 0 8px; color: var(--rule); }
+  @media (max-width: 480px) {
+    header { padding: 64px 0 40px; }
+    footer .sep { display: none; }
+    footer span.item { display: block; }
+  }
 </style>
 </head>
-
 <body>
-	
-	<p style="text-align: center"><img src="img/Concepto.png" alt="" width="800" class="logo"/></p>
-	
+
+<header>
+  <img src="img/logo.svg" alt="Concepto.tech — Concepto Technology B.V.">
+  <p class="tagline">Independent software research &amp; development</p>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>About</h2>
+    <p>Concepto Technology B.V. is a small, independent software company based in the Netherlands. We work at the intersection of software engineering and semantics: how information is structured, what it means, and how software can put that meaning to work for people.</p>
+  </section>
+
+  <section>
+    <h2>What we do</h2>
+    <p><strong>Applied research.</strong> We take on selected projects in data semantics, knowledge representation, and information modelling — turning research ideas into working software.</p>
+    <p><strong>Products.</strong> We design and build our own software products, with a focus on Apple platforms. We care about craftsmanship and privacy: software should be a pleasure to use and respectful of the data it holds.</p>
+    <p><strong>Advisory.</strong> On occasion we advise organisations on structuring, integrating, and making sense of their data.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>The simplest way to reach us is by email: <a href="mailto:info@concepto.tech">info@concepto.tech</a>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="item">Concepto Technology B.V.</span><span class="sep">·</span>
+    <span class="item">KvK 42052624</span><span class="sep">·</span>
+    <span class="item">The Netherlands</span><span class="sep">·</span>
+    <span class="item">© 2026</span>
+  </div>
+</footer>
+
 </body>
 </html>
